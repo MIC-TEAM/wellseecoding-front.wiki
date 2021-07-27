@@ -34,12 +34,6 @@
 - Remove : 삭제에 대한 커밋
 - update : (ex) Update A to B | a를 b로 업데이트에 대한 커밋
 
-<br>
-
-## 📝 className
-
-- 카멜 기법 
-(ex) HeaderTitle, ContentTitle
 
 <br>
 
@@ -49,6 +43,13 @@
 
 - 이런 식으로 한 컴포넌트를 생성할 때 폴더명을 컴포넌트 이름으로 하고 index와 style로 구분합니다.
 - 한 파일에 코드 라인은 가독성을 위해 최대 120줄 까지 허용합니다.
+
+<br>
+
+### 📝 className
+
+- 카멜 기법 
+(ex) HeaderTitle, ContentTitle
 
 <br>
 
