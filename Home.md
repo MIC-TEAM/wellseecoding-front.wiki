@@ -1,0 +1,73 @@
+# 💻 웰시코딩 프론트엔드 협업 규칙
+>  7월 27일 | 프론트엔드 회의록 정리
+
+<br>
+
+
+## 기술스택
+
+- React(Next.js)
+- Typescript
+- redux
+- redux-saga
+- axios
+- emotion.js
+- yarn
+
+<br>
+
+## 브런치명
+
+`#1` ~ `#50` 이런식으로 `#`으로 시작해서 숫자로 생성
+
+<br>
+
+## Commit 메시지 규칙
+
+- add : 코드나 테스트, 예제, 문서 등의 추가에 대한 커밋
+- feat : 새로운 기능에 대한 커밋
+- docs : 문서 수정에 대한 커밋
+- fix : 수정에 대한 커밋
+- chore : 그 외 자잘한 수정에 대한 커밋
+- refactor : 코드 리팩토링에 대한 커밋
+- test : 테스트 코드 수정에 대한 커밋
+- Remove : 삭제에 대한 커밋
+- update : (ex) Update A to B | a를 b로 업데이트에 대한 커밋
+
+<br>
+
+## className
+
+- 카멜 기법 
+(ex) HeaderTitle, ContentTitle
+
+<br>
+
+## 디렉토리 & 파일 관리
+
+![](https://images.velog.io/images/leemember/post/6234b85a-63d6-4833-b8c7-7cc4535b5889/KakaoTalk_Photo_2021-07-28-01-26-20.png)
+
+- 이런 식으로 한 컴포넌트를 생성할 때 폴더명을 컴포넌트 이름으로 하고 index와 style로 구분합니다.
+- 한 파일에 코드 라인은 가독성을 위해 최대 120줄 까지 허용합니다.
+
+<br>
+
+## emotion 작업
+
+<br>
+
+![](https://images.velog.io/images/leemember/post/959f2210-7b18-4685-8993-175e83d9c05a/%E3%85%87%E3%85%87.png)
+
+이런식으로 작업하기. 이렇게 작업하면 좋은점 알아봤습니다.
+
+- tsx 안에서 이게 어떤 태그인지 바로 알 수 있다는 점 (styled-components 같은 경우에는 컴포넌트 이름에 div나 p를 써놓지 않으면 이게 어떤 태그인지 알 수 없습니다.)
+- className을 임의로 생성해줍니다.
+
+### emotion | 자주 사용하는 레이아웃, 포인트컬러, 반응형
+
+자주 사용하는 레이아웃과 포인트컬러 그리고 반응형 사이즈는 글로벌하게 사용할 수 있도록 공통 폴더에 작업하시면 될 것 같습니다. `src/styles/...`
+- 레이아웃 : src/styles/layout
+- 포인트 컬러 : src/styles/color
+- 반응형 사이즈 : src/styles/theme
+
+> 참고자료 : https://www.howdy-mj.me/css/emotion.js-intro/
