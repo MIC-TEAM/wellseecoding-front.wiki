@@ -46,7 +46,7 @@
 
 <br>
 
-### 📝 className
+### className
 
 - 카멜 기법 
 (ex) HeaderTitle, ContentTitle
