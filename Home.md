@@ -4,7 +4,7 @@
 <br>
 
 
-## 기술스택
+## 🛠 기술스택
 
 - React(Next.js)
 - Typescript
@@ -16,13 +16,13 @@
 
 <br>
 
-## 브런치명
+## 🏷 브런치명
 
 `#1` ~ `#50` 이런식으로 `#`으로 시작해서 숫자로 생성
 
 <br>
 
-## Commit 메시지 규칙
+## 📃 Commit 메시지 규칙
 
 - add : 코드나 테스트, 예제, 문서 등의 추가에 대한 커밋
 - feat : 새로운 기능에 대한 커밋
@@ -36,14 +36,14 @@
 
 <br>
 
-## className
+## 📝 className
 
 - 카멜 기법 
 (ex) HeaderTitle, ContentTitle
 
 <br>
 
-## 디렉토리 & 파일 관리
+## 📝 디렉토리 & 파일 관리
 
 ![](https://images.velog.io/images/leemember/post/6234b85a-63d6-4833-b8c7-7cc4535b5889/KakaoTalk_Photo_2021-07-28-01-26-20.png)
 
@@ -52,7 +52,7 @@
 
 <br>
 
-## emotion 작업
+## 👩🏻‍🎤 emotion 작업
 
 <br>
 
