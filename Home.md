@@ -28,9 +28,8 @@
 - feat : 새로운 기능에 대한 커밋
 - docs : 문서 수정에 대한 커밋
 - fix : 수정에 대한 커밋
-- chore : 그 외 자잘한 수정에 대한 커밋
 - refactor : 코드 리팩토링에 대한 커밋
-- test : 테스트 코드 수정에 대한 커밋
+- test : 테스트 코드 대한 커밋
 - Remove : 삭제에 대한 커밋
 - update : (ex) Update A to B | a를 b로 업데이트에 대한 커밋
 
