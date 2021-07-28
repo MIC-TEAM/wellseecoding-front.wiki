@@ -16,9 +16,9 @@
 
 <br>
 
-## 🏷 브런치명
+## 🏷 브런치 전략
 
-`#1` ~ `#50` 이런식으로 `#`으로 시작해서 숫자로 생성
+- Git-flow
 
 <br>
 
@@ -41,14 +41,14 @@
 ![](https://images.velog.io/images/leemember/post/6234b85a-63d6-4833-b8c7-7cc4535b5889/KakaoTalk_Photo_2021-07-28-01-26-20.png)
 
 - 이런 식으로 한 컴포넌트를 생성할 때 폴더명을 컴포넌트 이름으로 하고 index와 style로 구분합니다.
-- 한 파일에 코드 라인은 가독성을 위해 최대 120줄 까지 허용합니다.
 
 <br>
 
-### className
+### Object Styles Convention
 
-- 카멜 기법 
-(ex) HeaderTitle, ContentTitle
+- 카멜 기법
+
+(ex) hotpink, hotpinkHoverOrFocus, hotpinkWithBlackBackground
 
 <br>
 
@@ -61,13 +61,12 @@
 이런식으로 작업하기. 이렇게 작업하면 좋은점 알아봤습니다.
 
 - tsx 안에서 이게 어떤 태그인지 바로 알 수 있다는 점 (styled-components 같은 경우에는 컴포넌트 이름에 div나 p를 써놓지 않으면 이게 어떤 태그인지 알 수 없습니다.)
-- className을 임의로 생성해줍니다.
 
 ### emotion | 자주 사용하는 레이아웃, 포인트컬러, 반응형
 
 자주 사용하는 레이아웃과 포인트컬러 그리고 반응형 사이즈는 글로벌하게 사용할 수 있도록 공동 폴더에 작업하시면 될 것 같습니다. `src/styles/...`
-- 레이아웃 : src/styles/layout
-- 포인트 컬러 : src/styles/color
-- 반응형 사이즈 : src/styles/theme
+- 레이아웃 : src/components/common/Layout.tsx
+- 포인트 컬러 : src/utils/color.ts
+- 반응형 사이즈 : src/utils/media-query.ts
 
 > 참고자료 : https://www.howdy-mj.me/css/emotion.js-intro/
