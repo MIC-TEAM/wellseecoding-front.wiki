@@ -19,11 +19,11 @@
 ## 🏷 브런치 전략
 
 ### Git-flow
-- master
-- develop
-- feature/{Task번호}
-- release
-- hotfix
+- master : 제품 출시 버전
+- develop : 다음 버전 개발
+- feature/{Task번호} : 기능 개발
+- release : 제품 출시 준비 (qa 진행)
+- hotfix : 라이브(master) 긴급 버그 수정
 
 <br>
 
