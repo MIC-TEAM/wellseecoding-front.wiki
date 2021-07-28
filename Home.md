@@ -18,7 +18,12 @@
 
 ## 🏷 브런치 전략
 
-- Git-flow
+### Git-flow
+- master
+- develop
+- feature/{Task번호}
+- release
+- hotfix
 
 <br>
 
