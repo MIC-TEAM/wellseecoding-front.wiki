@@ -64,7 +64,8 @@
 
 ### emotion | 자주 사용하는 레이아웃, 포인트컬러, 반응형
 
-자주 사용하는 레이아웃과 포인트컬러 그리고 반응형 사이즈는 글로벌하게 사용할 수 있도록 공동 폴더에 작업하시면 될 것 같습니다. `src/styles/...`
+자주 사용하는 레이아웃과 포인트컬러 그리고 반응형 사이즈는 글로벌하게 사용할 수 있도록 공동 폴더에 작업하시면 될 것 같습니다. 
+- 공통 스타일 : src/utils/global-styles.ts
 - 레이아웃 : src/components/common/Layout.tsx
 - 포인트 컬러 : src/utils/color.ts
 - 반응형 사이즈 : src/utils/media-query.ts
