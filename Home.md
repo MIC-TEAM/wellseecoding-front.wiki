@@ -46,6 +46,7 @@
 ![](https://images.velog.io/images/leemember/post/6234b85a-63d6-4833-b8c7-7cc4535b5889/KakaoTalk_Photo_2021-07-28-01-26-20.png)
 
 - 이런 식으로 한 컴포넌트를 생성할 때 폴더명을 컴포넌트 이름으로 하고 index와 style로 구분합니다.
+- 단, pages 폴더내 컴포넌트는 jsx와 style을 분리하지 않고 하나의 페이지 컴포넌트에 구현 (url 생성 이슈)
 
 <br>
 
