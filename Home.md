@@ -25,6 +25,11 @@
 - release : 제품 출시 준비 (qa 진행)
 - hotfix : 라이브(master) 긴급 버그 수정
 
+
+처음에는 master와 develop 브랜치가 존재합니다. 물론 develop 브랜치는 master에서부터 시작된 브랜치입니다. develop 브랜치에서는 상시로 버그를 수정한 커밋들이 추가됩니다. 새로운 기능 추가 작업이 있는 경우 develop 브랜치에서 feature 브랜치를 생성합니다. feature 브랜치는 언제나 develop 브랜치에서부터 시작하게 됩니다. 기능 추가 작업이 완료되었다면 feature 브랜치는 develop 브랜치로 merge 됩니다. develop에 이번 버전에 포함되는 모든 기능이 merge 되었다면 QA를 하기 위해 develop 브랜치에서부터 release 브랜치를 생성합니다. QA를 진행하면서 발생한 버그들은 release 브랜치에 수정됩니다. QA를 무사히 통과했다면 release 브랜치를 master와 develop 브랜치로 merge 합니다. 마지막으로 출시된 master 브랜치에서 버전 태그를 추가합니다.
+
+>  참고자료 : https://techblog.woowahan.com/2553/
+
 <br>
 
 ## 📃 Commit 메시지 규칙
@@ -67,13 +72,5 @@
 이런식으로 작업하기. 이렇게 작업하면 좋은점 알아봤습니다.
 
 - tsx 안에서 이게 어떤 태그인지 바로 알 수 있다는 점 (styled-components 같은 경우에는 컴포넌트 이름에 div나 p를 써놓지 않으면 이게 어떤 태그인지 알 수 없습니다.)
-
-### emotion | 자주 사용하는 레이아웃, 포인트컬러, 반응형
-
-자주 사용하는 레이아웃과 포인트컬러 그리고 반응형 사이즈는 글로벌하게 사용할 수 있도록 공동 폴더에 작업하시면 될 것 같습니다. 
-- 공통 스타일 : src/utils/global-styles.ts
-- 레이아웃 : src/components/common/Layout.tsx
-- 포인트 컬러 : src/utils/color.ts
-- 반응형 사이즈 : src/utils/media-query.ts
 
 > 참고자료 : https://www.howdy-mj.me/css/emotion.js-intro/
