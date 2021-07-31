@@ -61,23 +61,28 @@ develop에 이번 버전에 포함되는 모든 기능이 merge 되었다면 QA�
 
 ### Components
 
-- 카멜 기법 : 첫 글자 대문자로
+- 파스칼 케이스 기법 : 첫 글자 대문자, 중간 포인트 단어도 대문자
 - 디렉토리 경로 : Header/Back.tsx, Header/Alarm.tsx 이런 식으로 컴포넌트는 전부 첫글자 대문자로 생성하기.
 
 (ex) HeaderTitle, FooterMenu
 
+
+<br>
+
 ### Pages
 
 - 스네이크 기법 : 첫 글자 소문자로
-- 디렉토리 경로 : login 폴더 안에 여러 파일이 들어있을 경우, login/login.tsx , login/login_error.tsx 이런식으로 생성하기.
-
-#### 📌 이슈 : login/index.tsx 로 할 경우, next.js에서 만들어주는 index 라는 url이 생성된다. 그러므로 주의하기
+- 디렉토리 경로 : login 폴더 안에 여러 파일이 들어있을 경우, login/index.tsx , login/login_error.tsx 이런식으로 생성하기.
 
 (ex) login_error, login_succses 
 
+
+
+<br>
+
 ### Object Styles Convention
 
-- 카멜 기법
+- 카멜 기법 : 첫 글자 소문자, 중간 포인트 단어부터 대문자
 
 (ex) hotpink, hotpinkHoverOrFocus, hotpinkWithBlackBackground
 
