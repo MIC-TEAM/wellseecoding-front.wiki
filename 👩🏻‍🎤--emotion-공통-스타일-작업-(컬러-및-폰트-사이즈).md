@@ -38,7 +38,7 @@ rem 값을 사용하는 이유는 반응형 작업물을 만들때 절대값인 
 
 ![](https://images.velog.io/images/leemember/post/4e21869e-6060-4d3a-9f61-9fe2d7a4bac0/KakaoTalk_Photo_2021-08-01-01-49-12.jpeg)
 
-사용하고자 하는 속성들은 `background: ${Common.colors.orange};` 이런식으로 사용해주시면 됩니다.
+사용하고자 하는 속성들은 `background: ${Common.colors.orange};` = `${변수명.객체명.속성명}` 이런식으로 사용해주시면 됩니다.
 
 
 
