@@ -76,7 +76,20 @@ develop에 이번 버전에 포함되는 모든 기능이 merge 되었다면 QA�
 
 (ex) login_error, login_succses 
 
+### 정리
 
+만약 컴포넌트와 페이지 작업을 할 때 함께해요 페이지 (together) 관련 된 작업을 할 것이면
+
+#### pages 경우 : 소문자
+(예시)
+- pages/together.tsx
+
+#### 컴포넌트 경우 : 파스칼 케이스
+(예시)
+- components/Together/Content.tsx
+- components/Together/TitleBox.tsx
+
+이런 식으로 생성해주시면 됩니다.
 
 <br>
 
