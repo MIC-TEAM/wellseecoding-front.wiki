@@ -88,18 +88,7 @@ develop에 이번 버전에 포함되는 모든 기능이 merge 되었다면 QA�
 
 <br>
 
-## 👩🏻‍🎤 emotion 작업
-
-<br>
-
-![](https://images.velog.io/images/leemember/post/959f2210-7b18-4685-8993-175e83d9c05a/%E3%85%87%E3%85%87.png)
-
-이런식으로 작업하기. 이렇게 작업하면 좋은점 알아봤습니다.
-
-- tsx 안에서 이게 어떤 태그인지 바로 알 수 있다는 점 (styled-components 같은 경우에는 컴포넌트 이름에 div나 p를 써놓지 않으면 이게 어떤 태그인지 알 수 없습니다.)
-
-
-## 📂 협업툴 네이밍 규칙
+## 🙆🏻‍♀️ 협업툴 네이밍 규칙
 
 ### 트렐로 일감번호
 - [wsc-001] PR 테스트
@@ -109,6 +98,19 @@ develop에 이번 버전에 포함되는 모든 기능이 merge 되었다면 QA�
 
 ### PR 제목
 - [wsc-001] PR 테스트
+
+
+<br>
+
+## 👩🏻‍🎤 emotion 작업
+
+<br>
+
+![](https://images.velog.io/images/leemember/post/959f2210-7b18-4685-8993-175e83d9c05a/%E3%85%87%E3%85%87.png)
+
+이런식으로 작업하기. 이렇게 작업하면 좋은점 알아봤습니다.
+
+- tsx 안에서 이게 어떤 태그인지 바로 알 수 있다는 점 (styled-components 같은 경우에는 컴포넌트 이름에 div나 p를 써놓지 않으면 이게 어떤 태그인지 알 수 없습니다.)
 
 
 > 참고자료 : https://www.howdy-mj.me/css/emotion.js-intro/
