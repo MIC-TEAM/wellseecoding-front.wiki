@@ -98,4 +98,17 @@ develop에 이번 버전에 포함되는 모든 기능이 merge 되었다면 QA�
 
 - tsx 안에서 이게 어떤 태그인지 바로 알 수 있다는 점 (styled-components 같은 경우에는 컴포넌트 이름에 div나 p를 써놓지 않으면 이게 어떤 태그인지 알 수 없습니다.)
 
+
+## 📂 협업툴 네이밍 규칙
+
+### 트렐로 일감번호
+- [wsc-001] PR 테스트
+
+### 브랜치명
+- feature/wsc-001
+
+### PR 제목
+- [wsc-001] PR 테스트
+
+
 > 참고자료 : https://www.howdy-mj.me/css/emotion.js-intro/
