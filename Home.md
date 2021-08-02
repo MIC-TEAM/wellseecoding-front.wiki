@@ -19,7 +19,7 @@
 ## 🏷 브런치 전략
 
 ### Git-flow
-- master : 제품 출시 버전
+- main : 제품 출시 버전
 - develop : 다음 버전 개발
 - feature/{Task번호} : 기능 개발
 - hotfix : 라이브(master) 긴급 버그 수정
